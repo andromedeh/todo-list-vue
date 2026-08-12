@@ -1,42 +1,53 @@
-# app2
+# 📝 TodoList com Vue
 
-This template should help get you started developing with Vue 3 in Vite.
+Projeto desenvolvido como parte dos meus estudos de Vue.js e Pinia, baseado em um curso disponível no YouTube. O objetivo do projeto é praticar conceitos de gerenciamento de estado, componentes, Composition API e integração com uma API REST.
 
-## Recommended IDE Setup
+## ⚒️ Tecnologias
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+- Vue.js
+- TypeScript
+- Pinia
+- Axios
+- Tailwind CSS
+- Vite
+- JSON Server
 
-## Recommended Browser Setup
+## 📚 Conceitos estudados
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+- Composition API, props, eventos, reatividade, componentização, comunicação entre componentes, requisições HTTP com Axios, integração com API REST
 
-## Type Support for `.vue` Imports in TS
+## 📌 Funcionalidades
 
-TypeScript cannot handle type information for `.vue` imports by default, so we replace the `tsc` CLI with `vue-tsc` for type checking. In editors, we need [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) to make the TypeScript language service aware of `.vue` types.
+- Listagem de tarefas
+- Criação de tarefas
+- Edição de tarefas
+- Marcação de tarefas como concluídas
+- Exclusão de tarefas
+- Persistência através de API REST
 
-## Customize configuration
+## ⚙️ Como rodar o projeto
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+### Pré-requisitos
 
-## Project Setup
+- Node.js
+- npm
 
-```sh
-npm install
-```
+### Instalação
 
-### Compile and Hot-Reload for Development
+Clone o repositório e entre na pasta do projeto.
 
-```sh
-npm run dev
-```
+Instale as dependências com o comando: 
+`npm install`
 
-### Type-Check, Compile and Minify for Production
+### Inicie a API
+`npx json-server database.json`
 
-```sh
-npm run build
-```
+### Inicie a aplicação Vue
+Em outro terminal, execute:
+`npm run dev`
+
+## 🔎 Referência
+
+Curso utilizado como referência para os estudos:
+
+[Curso gratuito Vue.js 3](https://youtube.com/playlist?list=PLcoYAcR89n-qTYqfWTGxXMnAvCqY3JF8w&si=SRBBOYpqwSpQKHZE)
