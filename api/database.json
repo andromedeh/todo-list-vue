@@ -1,0 +1,15 @@
+{
+  "todos": [
+    {
+      "title": "Estudo Nest",
+      "completed": false,
+      "id": "ulZfaYmGIQY"
+    },
+    {
+      "title": "Estudo Vue",
+      "completed": false,
+      "id": "hAPCcJtGCA8"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
